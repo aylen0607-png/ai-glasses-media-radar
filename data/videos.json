@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-11-30T10:59:33.289Z",
+  "updatedAt": "2026-12-01T18:34:24.131Z",
   "videos": [
+    {
+      "id": "rokid-video-yt-9JIDBLeyWIA",
+      "brand": "Rokid",
+      "product": "Rokid Glasses / Style",
+      "region": "中国 / 全球",
+      "type": "Official YouTube video",
+      "title": "Rokid Ai Glasses Style LIVE | Black Friday Final Days",
+      "url": "https://www.youtube.com/watch?v=9JIDBLeyWIA",
+      "sourceUrl": "https://www.youtube.com/@rokidglobal",
+      "thumbnail": "https://i.ytimg.com/vi/9JIDBLeyWIA/maxresdefault.jpg?v=6b0ef58b",
+      "description": "Join us live for a closer look at Rokid Ai Glasses Style. See hands-free AI assistance, real-time translation, and the 12 MP camera in action. The glasses weigh just 38.5 g. Bring your questions to the live chat. Live stream: Dec 2, 8 AM–12 PM Beijing time Black Friday offer: US$150, down from US$399. Save US$249. Shop: https://global.rokid.com/products/roki",
+      "publishedAt": "2026-12-01T16:27:53Z",
+      "verified": true
+    },
+    {
+      "id": "even-g2-yt-V0V7mpXLPg8",
+      "brand": "Even Realities",
+      "product": "Even G2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "How to Master High-Stakes Conversations, with Stanford Communications Expert Matt Abrahams",
+      "url": "https://www.youtube.com/watch?v=V0V7mpXLPg8",
+      "sourceUrl": "https://www.youtube.com/@EvenRealities",
+      "thumbnail": "https://i.ytimg.com/vi/V0V7mpXLPg8/maxresdefault.jpg",
+      "description": "Strong communication isn't about saying more. It's about making your message matter. In this conversation, Matt Abrahams, Lecturer in Strategic Communication at Stanford Graduate School of Business and host of @ThinkFastTalkSmart podcast shares how we can become more effective communicators by preparing intentionally, thinking clearly, and staying present in",
+      "publishedAt": "2026-11-30T14:00:35Z",
+      "verified": true
+    },
     {
       "id": "even-g2-yt-IKdRC6xaFU0",
       "brand": "Even Realities",
