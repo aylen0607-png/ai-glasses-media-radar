@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-02T23:50:26.848Z",
+  "updatedAt": "2026-12-04T02:49:44.854Z",
   "videos": [
+    {
+      "id": "rokid-video-yt-WYsTmLaJdms",
+      "brand": "Rokid",
+      "product": "Rokid Glasses / Style",
+      "region": "中国 / 全球",
+      "type": "Official YouTube video",
+      "title": "Rokid Ai Glasses Style Live Sale | $150 with Code",
+      "url": "https://www.youtube.com/watch?v=WYsTmLaJdms",
+      "sourceUrl": "https://www.youtube.com/@rokidglobal",
+      "thumbnail": "https://i.ytimg.com/vi/WYsTmLaJdms/maxresdefault.jpg?v=6b1133e6",
+      "description": "Join us live to see Rokid Ai Glasses Style in action. We’ll show you hands-free AI assistance, real-time translation, and the 12 MP camera. Use code LIVE150 at checkout to get Rokid Ai Glasses Style for US$150. That’s US$249 off the regular price of US$399. Shop the live deal:https://global.rokid.com/products/rokid-ai-glasses-style?utm_source=livestream&utm_",
+      "publishedAt": "2026-12-03T09:18:27Z",
+      "verified": true
+    },
     {
       "id": "even-g2-yt-V0V7mpXLPg8",
       "brand": "Even Realities",
