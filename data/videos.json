@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-07T10:57:35.643Z",
+  "updatedAt": "2026-12-08T12:47:47.795Z",
   "videos": [
+    {
+      "id": "rayban-meta-yt-jlhKLmujDy0",
+      "brand": "Meta × Ray-Ban",
+      "product": "Ray-Ban Meta Gen 2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "Helicopter Skydiving Like You've Never Seen Before 🚁",
+      "url": "https://www.youtube.com/watch?v=jlhKLmujDy0",
+      "sourceUrl": "https://www.youtube.com/@raybanmeta",
+      "thumbnail": "https://i.ytimg.com/vi/jlhKLmujDy0/maxresdefault.jpg",
+      "description": "Experience the ultimate adrenaline rush from a whole new perspective with Ray-Ban Meta AI glasses. From the helicopter to the open sky, see how hands-free capture lets you stay in the moment while recording the adventure from your own point of view. No phone in hand. Just the thrill of the jump and a POV worth sharing. Discover more about Ray-Ban Meta AI gla",
+      "publishedAt": "2026-12-07T16:21:31Z",
+      "verified": true
+    },
+    {
+      "id": "even-g2-yt-QexpMCZES8Y",
+      "brand": "Even Realities",
+      "product": "Even G2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "How to Use Knowledge Base on Even G2",
+      "url": "https://www.youtube.com/watch?v=QexpMCZES8Y",
+      "sourceUrl": "https://www.youtube.com/@EvenRealities",
+      "thumbnail": "https://i.ytimg.com/vi/QexpMCZES8Y/maxresdefault.jpg",
+      "description": "Knowledge Base brings your conversations and documents together into a structured, evolving Knowledge Tree, giving Even AI 2.0 and Conversate Pro context beyond the conversation you're having now. In this tutorial, discover how to build, explore and personalize your Knowledge Base, manage your sources, and turn scattered information into knowledge you can pu",
+      "publishedAt": "2026-12-07T14:00:10Z",
+      "verified": true
+    },
     {
       "id": "even-g2-yt-E7TpMQpDmbQ",
       "brand": "Even Realities",
