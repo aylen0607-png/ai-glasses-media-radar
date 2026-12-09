@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-08T12:47:47.795Z",
+  "updatedAt": "2026-12-09T14:13:29.046Z",
   "videos": [
+    {
+      "id": "even-g2-yt-aTb2JB9BNU0",
+      "brand": "Even Realities",
+      "product": "Even G2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "Holiday Travel with Even G2",
+      "url": "https://www.youtube.com/watch?v=aTb2JB9BNU0",
+      "sourceUrl": "https://www.youtube.com/@EvenRealities",
+      "thumbnail": "https://i.ytimg.com/vi/aTb2JB9BNU0/maxresdefault.jpg",
+      "description": "Less to remember. More to look forward to. With Even AI on Even G2, keep track of the little things before your next big adventure. Discover Even G2: https://evenrealities.bio/ytb",
+      "publishedAt": "2026-12-09T14:00:28Z",
+      "verified": true
+    },
     {
       "id": "rayban-meta-yt-jlhKLmujDy0",
       "brand": "Meta × Ray-Ban",
