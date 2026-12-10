@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-09T14:13:29.046Z",
+  "updatedAt": "2026-12-10T16:19:58.750Z",
   "videos": [
+    {
+      "id": "even-g2-yt-rq9xn7MmNgk",
+      "brand": "Even Realities",
+      "product": "Even G2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "The Keyboard Was Just the Beginning.",
+      "url": "https://www.youtube.com/watch?v=rq9xn7MmNgk",
+      "sourceUrl": "https://www.youtube.com/@EvenRealities",
+      "thumbnail": "https://i.ytimg.com/vi/rq9xn7MmNgk/maxresdefault.jpg",
+      "description": "The way we communicate with technology has continually evolved. Terminal Mode on Even G2 introduces voice and gestures as another way to interact with AI agents.",
+      "publishedAt": "2026-12-10T13:11:19Z",
+      "verified": true
+    },
     {
       "id": "even-g2-yt-aTb2JB9BNU0",
       "brand": "Even Realities",
