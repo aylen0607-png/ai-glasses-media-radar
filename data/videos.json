@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-10T16:19:58.750Z",
+  "updatedAt": "2026-12-11T17:36:06.456Z",
   "videos": [
+    {
+      "id": "even-g2-yt-67g36_nB34w",
+      "brand": "Even Realities",
+      "product": "Even G2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "AI Agents in Your Sight 24/7",
+      "url": "https://www.youtube.com/watch?v=67g36_nB34w",
+      "sourceUrl": "https://www.youtube.com/@EvenRealities",
+      "thumbnail": "https://i.ytimg.com/vi/67g36_nB34w/maxresdefault.jpg",
+      "description": "AI glasses shouldn't lock you into one AI agent. Bring Your Own AI Agent lets you connect Muse, Grok Bot, Claude Code, Codex, OpenClaw, or your own custom agent to Even G2 smart glasses. Just say “Hey Even” to talk to your chosen agent and see its reply right in view. Switch seamlessly between agents with a simple gesture on your glasses. Your AI agents, all",
+      "publishedAt": "2026-12-11T14:00:37Z",
+      "verified": true
+    },
     {
       "id": "even-g2-yt-rq9xn7MmNgk",
       "brand": "Even Realities",
