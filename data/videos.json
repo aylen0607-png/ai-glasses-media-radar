@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-17T08:00:44.158Z",
+  "updatedAt": "2026-12-18T07:43:28.853Z",
   "videos": [
+    {
+      "id": "even-g2-yt-BBes3OIq0YM",
+      "brand": "Even Realities",
+      "product": "Even G2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "The Details, Unboxed: The Temples.",
+      "url": "https://www.youtube.com/watch?v=BBes3OIq0YM",
+      "sourceUrl": "https://www.youtube.com/@EvenRealities",
+      "thumbnail": "https://i.ytimg.com/vi/BBes3OIq0YM/maxresdefault.jpg",
+      "description": "How does the placement of internal circuitry influence the design of smart glasses? Explore the lightweight titanium temples, integrated circuitry and hardware engineering behind Even G2. Learn more: https://evenrealities.bio/ytb",
+      "publishedAt": "2026-12-17T14:53:25Z",
+      "verified": true
+    },
     {
       "id": "even-g2-yt-67g36_nB34w",
       "brand": "Even Realities",
@@ -25,7 +39,7 @@
       "url": "https://www.youtube.com/watch?v=rq9xn7MmNgk",
       "sourceUrl": "https://www.youtube.com/@EvenRealities",
       "thumbnail": "https://i.ytimg.com/vi/rq9xn7MmNgk/maxresdefault.jpg",
-      "description": "The way we communicate with technology has continually evolved. Terminal Mode on Even G2 introduces voice and gestures as another way to interact with AI agents.",
+      "description": "The way we communicate with technology has continually evolved. Terminal Mode on Even G2 introduces voice and gestures as another way to interact with AI agents. Learn more: https://evenrealities.bio/ytb",
       "publishedAt": "2026-12-10T13:11:19Z",
       "verified": true
     },
