@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T07:43:28.853Z",
+  "updatedAt": "2026-12-19T07:25:40.666Z",
   "videos": [
+    {
+      "id": "even-g2-yt-6OqfPJ9Mh-4",
+      "brand": "Even Realities",
+      "product": "Even G2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "What Does an Optical Expert Think of Smart Glasses? | Even G2",
+      "url": "https://www.youtube.com/watch?v=6OqfPJ9Mh-4",
+      "sourceUrl": "https://www.youtube.com/@EvenRealities",
+      "thumbnail": "https://i.ytimg.com/vi/6OqfPJ9Mh-4/maxresdefault.jpg",
+      "description": "Steven R., owner of EuroOptica, shares his first impressions of the Even G2 smart glasses and R1 smart ring, exploring design, functionality and the intersection of optical craftsmanship and wearable technology. #EvenRealities #EvenG2 #SmartGlasses #WearableTech #OpticalInnovation #Shorts Learn more: https://evenrealities.bio/ytb",
+      "publishedAt": "2026-12-18T12:40:46Z",
+      "verified": true
+    },
     {
       "id": "even-g2-yt-BBes3OIq0YM",
       "brand": "Even Realities",
