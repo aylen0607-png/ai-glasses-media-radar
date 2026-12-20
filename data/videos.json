@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T07:25:40.666Z",
+  "updatedAt": "2026-12-20T07:34:06.356Z",
   "videos": [
+    {
+      "id": "rayban-meta-yt-m9Op1igRVzo",
+      "brand": "Meta × Ray-Ban",
+      "product": "Ray-Ban Meta Gen 2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "Après approved. @Diplo unboxes Ray-Ban Meta Audio Clubmaster at The Snow Lodge Aspen.",
+      "url": "https://www.youtube.com/watch?v=m9Op1igRVzo",
+      "sourceUrl": "https://www.youtube.com/@raybanmeta",
+      "thumbnail": "https://i.ytimg.com/vi/m9Op1igRVzo/maxresdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-20T01:11:38Z",
+      "verified": true
+    },
     {
       "id": "even-g2-yt-6OqfPJ9Mh-4",
       "brand": "Even Realities",
