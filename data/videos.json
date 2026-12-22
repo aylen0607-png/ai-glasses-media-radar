@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-21T08:21:59.101Z",
+  "updatedAt": "2026-12-22T08:26:46.909Z",
   "videos": [
+    {
+      "id": "rayban-meta-yt-BatLTQ-_0ew",
+      "brand": "Meta × Ray-Ban",
+      "product": "Ray-Ban Meta Gen 2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "Traveling With Ray-Ban Meta Glasses: Live Translation in Action",
+      "url": "https://www.youtube.com/watch?v=BatLTQ-_0ew",
+      "sourceUrl": "https://www.youtube.com/@raybanmeta",
+      "thumbnail": "https://i.ytimg.com/vi/BatLTQ-_0ew/maxresdefault.jpg",
+      "description": "Can you travel to another country without speaking the language? Join @katamogz in South Korea as she puts the AI-powered translation features of Ray-Ban Meta smart glasses to the test. From translating Korean restaurant menus to having real-time conversations with locals, discover how Meta AI can help you communicate across languages, hands-free. In this vi",
+      "publishedAt": "2026-12-21T21:31:34Z",
+      "verified": true
+    },
     {
       "id": "rayban-meta-yt-m9Op1igRVzo",
       "brand": "Meta × Ray-Ban",
