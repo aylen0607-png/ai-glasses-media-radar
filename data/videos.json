@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-23T08:17:09.625Z",
+  "updatedAt": "2026-12-24T08:16:10.552Z",
   "videos": [
+    {
+      "id": "rokid-video-yt-Hv_G9gJb7rc",
+      "brand": "Rokid",
+      "product": "Rokid Glasses / Style",
+      "region": "中国 / 全球",
+      "type": "Official YouTube video",
+      "title": "Rokid Full-Color AI Glasses Launch LIVE",
+      "url": "https://www.youtube.com/watch?v=Hv_G9gJb7rc",
+      "sourceUrl": "https://www.youtube.com/@rokidglobal",
+      "thumbnail": "https://i.ytimg.com/vi/Hv_G9gJb7rc/maxresdefault.jpg?v=6b2cbead",
+      "description": "🔔 Sign up for Rokid Color launch updates! https://global.rokid.com/pages/rokid-color Full Color. Full Power. Join us live from The Liberace Mansion in Las Vegas as we unveil the next generation of Rokid AI glasses. Get an exclusive first look at our latest innovations, experience live product demonstrations, and hear from the partners and developers shaping",
+      "publishedAt": "2026-12-24T06:41:47Z",
+      "verified": true
+    },
+    {
+      "id": "rayban-meta-yt-JISWnVNPdoU",
+      "brand": "Meta × Ray-Ban",
+      "product": "Ray-Ban Meta Gen 2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "How to Translate Languages With Ray-Ban Meta Glasses 🌎",
+      "url": "https://www.youtube.com/watch?v=JISWnVNPdoU",
+      "sourceUrl": "https://www.youtube.com/@raybanmeta",
+      "thumbnail": "https://i.ytimg.com/vi/JISWnVNPdoU/maxresdefault.jpg",
+      "description": "#RayBanMeta #MetaAI #LiveTranslation #SmartGlasses #SouthKorea",
+      "publishedAt": "2026-12-23T18:00:20Z",
+      "verified": true
+    },
+    {
+      "id": "even-g2-yt-LFecHw1K6hE",
+      "brand": "Even Realities",
+      "product": "Even G2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "A Day in London",
+      "url": "https://www.youtube.com/watch?v=LFecHw1K6hE",
+      "sourceUrl": "https://www.youtube.com/@EvenRealities",
+      "thumbnail": "https://i.ytimg.com/vi/LFecHw1K6hE/maxresdefault.jpg",
+      "description": "The greatest gift is your undivided attention. Learn more about Even Realities at https://evenrealities.bio/ytb Build for Even G2: https://hub.evenrealities.com/catalogue",
+      "publishedAt": "2026-12-23T14:00:28Z",
+      "verified": true
+    },
     {
       "id": "rayban-meta-yt-PfknTr57Jis",
       "brand": "Meta × Ray-Ban",
