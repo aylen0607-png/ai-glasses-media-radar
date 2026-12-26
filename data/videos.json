@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-25T08:32:33.456Z",
+  "updatedAt": "2026-12-26T08:07:33.067Z",
   "videos": [
+    {
+      "id": "even-g2-yt-Gj3ZDROZVWE",
+      "brand": "Even Realities",
+      "product": "Even G2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "Holiday Conversations with Even G2",
+      "url": "https://www.youtube.com/watch?v=Gj3ZDROZVWE",
+      "sourceUrl": "https://www.youtube.com/@EvenRealities",
+      "thumbnail": "https://i.ytimg.com/vi/Gj3ZDROZVWE/maxresdefault.jpg",
+      "description": "The best conversations deserve your undivided attention. Conversate on Even G2 helps you capture the details and know the context without reaching for your phone.",
+      "publishedAt": "2026-12-25T15:00:34Z",
+      "verified": true
+    },
     {
       "id": "rokid-video-yt-Hv_G9gJb7rc",
       "brand": "Rokid",
