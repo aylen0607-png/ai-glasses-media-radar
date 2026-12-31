@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-30T08:58:00.109Z",
+  "updatedAt": "2026-12-31T08:56:24.467Z",
   "videos": [
+    {
+      "id": "even-g2-yt-X7yQrauJKfw",
+      "brand": "Even Realities",
+      "product": "Even G2",
+      "region": "海外",
+      "type": "Official YouTube video",
+      "title": "Three Moves That Defined 2026 | Even Journal EP. 11",
+      "url": "https://www.youtube.com/watch?v=X7yQrauJKfw",
+      "sourceUrl": "https://www.youtube.com/@EvenRealities",
+      "thumbnail": "https://i.ytimg.com/vi/X7yQrauJKfw/maxresdefault.jpg",
+      "description": "What does progress look like when technology is designed to complement life instead of compete for our attention? In the final episode of Even Journal for 2026, Will and David reflect on a defining year for Even Realities. From refining the Even G2 experience and opening up our developer ecosystem to expanding our global presence, we explore the decisions, m",
+      "publishedAt": "2026-12-30T14:00:20Z",
+      "verified": true
+    },
     {
       "id": "rayban-meta-yt-bkvpqffaUG0",
       "brand": "Meta × Ray-Ban",
